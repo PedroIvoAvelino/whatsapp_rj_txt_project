@@ -1,0 +1,19 @@
+# Ambiente virtual
+env/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos do macOS
+.DS_Store
+
+# Bancos locais
+*.db
+
+# Saídas grandes (se não quiser versionar)
+output_mensagens/
+output_pdfs/
+output_imagens/
+
